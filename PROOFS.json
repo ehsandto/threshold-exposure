@@ -1,0 +1,124 @@
+{
+  "network": "StudioNet",
+  "source_commit": "2fe0d38fdd43091c257c670f9117228d47d1c4ab",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x032b8d23ee1e19C0BFE60bAfD076c323C621b430",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xd42dd3aab6f143579b80f4a0821a6697e211962876cf0d9c5e8a126b0ddf75b0",
+      "receipt": {
+        "hash": "0xd42dd3aab6f143579b80f4a0821a6697e211962876cf0d9c5e8a126b0ddf75b0",
+        "address": "0xfD75717cBe5a698e1031Ce16a6A206b9281ee48D",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "measure",
+      "signer": "0x032b8d23ee1e19C0BFE60bAfD076c323C621b430",
+      "nonce": "0x1",
+      "functionName": "measure",
+      "args": [
+        "ehsandto/threshold-exposure/2fe0d38fdd43091c257c670f9117228d47d1c4ab/fixtures/observer-log.txt",
+        "d1a036965e1c5a5894002b6f6044357d9a499fb94cf13ef639e9ca6f30ca13c2",
+        5
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x6ff509957a40786978e3cf34c08c2fc9368ec1a854a8ec9fab9c8680603ec578",
+      "receipt": {
+        "hash": "0x6ff509957a40786978e3cf34c08c2fc9368ec1a854a8ec9fab9c8680603ec578",
+        "address": "0xfD75717cBe5a698e1031Ce16a6A206b9281ee48D",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0x032b8d23ee1e19C0BFE60bAfD076c323C621b430",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0xfD75717cBe5a698e1031Ce16a6A206b9281ee48D",
+  "source": {
+    "address": "0xfD75717cBe5a698e1031Ce16a6A206b9281ee48D",
+    "source_match": true,
+    "sha256": "fbae2310ce7a0a89be6a1d20de81ab6452f48e09a2ff1a17216d9221130e3017"
+  },
+  "measurement": {
+    "duration": [
+      9,
+      2
+    ],
+    "excess": [
+      27,
+      4
+    ],
+    "samples": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "segments": [
+      {
+        "end": [
+          4,
+          1
+        ],
+        "excess": [
+          9,
+          4
+        ],
+        "start": [
+          5,
+          2
+        ]
+      },
+      {
+        "end": [
+          7,
+          1
+        ],
+        "excess": [
+          9,
+          2
+        ],
+        "start": [
+          4,
+          1
+        ]
+      }
+    ],
+    "sha256": "d1a036965e1c5a5894002b6f6044357d9a499fb94cf13ef639e9ca6f30ca13c2",
+    "source": "Observer's final readings for a simulated signal. Times are minutes from the reference clock, and the signal is measured in points.\nAt minute zero the signal was measured at zero points.\nThe observer recorded eight points at minute four.\nAt minute ten the measured signal was two points.\nThe pre-run forecast of nine points at minute four was a forecast only.\n",
+    "status": "READY",
+    "threshold": 5,
+    "url": "https://raw.githubusercontent.com/ehsandto/threshold-exposure/2fe0d38fdd43091c257c670f9117228d47d1c4ab/fixtures/observer-log.txt"
+  },
+  "verified": true
+}

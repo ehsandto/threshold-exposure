@@ -7,3 +7,5 @@ The leader and validators independently retrieve the complete text, verify its b
 The contract models a straight line between adjacent samples. It clips each segment at the threshold and sums the length and area of the excess portions. Each rational value is represented as a numerator and positive denominator. The receipt includes the exact source, samples, clipped segments, duration in minutes, and area in point-minutes. Results are scoped to the sample window and the linear interpolation model.
 
 Run `pip install -r requirements-dev.txt`, `genvm-lint check contracts/ThresholdExposure.py`, and `python -m pytest tests -q`.
+
+[StudioNet verification](LIVE_PROOFS.md) · [Submission text](SUBMISSION.md)

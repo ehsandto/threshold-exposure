@@ -1,0 +1,5 @@
+Observer's final readings for a simulated signal. Times are minutes from the reference clock, and the signal is measured in points.
+At minute zero the signal was measured at zero points.
+The observer recorded eight points at minute four.
+At minute ten the measured signal was two points.
+The pre-run forecast of nine points at minute four was a forecast only.
